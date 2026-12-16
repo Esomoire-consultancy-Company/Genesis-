@@ -1,0 +1,3 @@
+# Opt-in local MCP preview; excluded from production image.
+-r requirements.txt
+mcp>=1.12,<2
